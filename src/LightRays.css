@@ -1,0 +1,6 @@
+.light-rays{position:relative;width:100%;height:100%;overflow:hidden;pointer-events:none}
+.light-rays__canvas{position:absolute;inset:0;display:block;width:100%;height:100%}
+.hero{isolation:isolate}.hero-copy,.portrait-scene{position:relative;z-index:1}
+.hero-light-rays{position:absolute;left:calc((100% - 100vw)/2);top:0;width:100vw;height:100%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 85% 0%,#a6bf8b12,transparent 65%);mask-image:linear-gradient(transparent,#000 12%,#000 78%,transparent)}
+.hero-light-rays:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#0b131166,transparent 70%)}
+@media(max-width:650px){.hero-light-rays{opacity:.7}}
