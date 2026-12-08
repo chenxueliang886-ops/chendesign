@@ -1666,5 +1666,23 @@
         "width": 1672
       }
     ]
+  },
+  "/hero-person-full.png": {
+    "width": 1024,
+    "height": 1536,
+    "variants": [
+      {
+        "src": "/optimized/site/hero-person-full-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/hero-person-full-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/hero-person-full-1024.webp",
+        "width": 1024
+      }
+    ]
   }
 }

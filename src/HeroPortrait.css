@@ -1,0 +1,5 @@
+.portrait-scene.hero-portrait{position:relative;isolation:isolate;width:min(100%,480px);max-width:480px;margin:0 auto;padding:0;perspective:none;align-self:center}
+.hero-portrait:before{content:'';position:absolute;inset:9% 9% 4%;z-index:-1;border-radius:50%;background:radial-gradient(ellipse at 50% 45%,#477f4d24,transparent 68%);pointer-events:none}
+.hero-person-full{position:relative;z-index:1;display:block;width:100%;height:auto;object-fit:contain;filter:none}
+.hero-portrait-orbit{position:absolute;z-index:0;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;filter:drop-shadow(0 0 7px #b4f361aa)}
+@media(max-width:650px){.portrait-scene.hero-portrait{width:min(100%,380px);max-width:380px;margin:26px auto 0}.hero-portrait-orbit{filter:drop-shadow(0 0 5px #b4f36199)}}
