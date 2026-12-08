@@ -333,6 +333,29 @@ export const projects = [
     ]
   },
   {
+    "id": "hongqi",
+    "name": "红旗智能语音系统",
+    "group": "后台系统",
+    "subtitle": "以语音分析与数据可视化连接销售服务。",
+    "tags": [
+      "B 端设计",
+      "语音分析",
+      "数据可视化"
+    ],
+    "pages": [
+      "/projects/hongqi/cover.png",
+      "/projects/hongqi/interior.png"
+    ],
+    "pageTitles": [
+      "项目封面",
+      "系统界面展示"
+    ],
+    "cover": "/projects/hongqi/cover.png",
+    "desc": "覆盖数据看板、DCC 邀约、展厅接待、话术搜索与系统设置，呈现销售服务中的语音分析、沟通评价与数据可视化界面。",
+    "category": "SYSTEM & DASHBOARD",
+    "type": "后台系统"
+  },
+  {
     "id": "xpeng",
     "name": "小鹏后台系统",
     "group": "后台系统",

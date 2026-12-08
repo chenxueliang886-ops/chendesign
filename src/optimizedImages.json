@@ -2260,5 +2260,41 @@
         "width": 1672
       }
     ]
+  },
+  "/projects/hongqi/cover.png": {
+    "width": 2560,
+    "height": 1440,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/hongqi/cover-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/hongqi/cover-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/hongqi/cover-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/hongqi/interior.png": {
+    "width": 2560,
+    "height": 1440,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/hongqi/interior-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/hongqi/interior-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/hongqi/interior-1920.webp",
+        "width": 1920
+      }
+    ]
   }
 }
