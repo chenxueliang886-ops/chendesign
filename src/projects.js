@@ -132,7 +132,7 @@ export const projects = [
       "车辆识别"
     ],
     "pages": [
-      "/projects/ai-technician/cover.jpg",
+      "/projects/ai-technician/cover-dark.jpg",
       "/projects/ai-technician/interfaces.jpg",
       "/projects/ai-technician/review-02.png",
       "/projects/ai-technician/review-03.png",
@@ -149,7 +149,7 @@ export const projects = [
       "/projects/ai-technician/review-14.png",
       "/projects/ai-technician/review-15.png"
     ],
-    "cover": "/projects/ai-technician/cover.jpg",
+    "cover": "/projects/ai-technician/cover-dark.jpg",
     "desc": "从产品背景与体验架构出发，展示首次使用、车辆信息补全、多路径车辆识别、AI 响应状态、专业回答、资料溯源、多模态交互、会话服务闭环与系统化设计。",
     "category": "APP & MINI PROGRAM",
     "type": "App / 小程序",

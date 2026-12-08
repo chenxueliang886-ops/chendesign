@@ -1630,5 +1630,23 @@
         "width": 1920
       }
     ]
+  },
+  "/projects/ai-technician/cover-dark.jpg": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/ai-technician/cover-dark-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/cover-dark-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/cover-dark-1672.webp",
+        "width": 1672
+      }
+    ]
   }
 }
