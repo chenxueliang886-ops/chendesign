@@ -6,7 +6,7 @@ import {gsap} from 'gsap';
 import {ScrollTrigger} from 'gsap/ScrollTrigger';
 import {getSlideDirection} from './reelDirection';
 gsap.registerPlugin(ScrollTrigger);
-const picks=['ai-membership','vw-app','ai-technician','automaster-gpt','geely','automaster'].map(id=>projects.find(p=>p.id===id)).filter(Boolean);
+const picks=['ai-membership','vw-app','ai-technician','automaster-gpt','anniversary-13','automaster'].map(id=>projects.find(p=>p.id===id)).filter(Boolean);
 export default function FeaturedReel({onOpen,onMore,inactive=false}){
  const [selected,setSelected]=useState(0),[shown,setShown]=useState(0),[loaded,setLoaded]=useState(new Set()),[failed,setFailed]=useState(new Set()),[paused,setPaused]=useState(false),[hover,setHover]=useState(false),[visible,setVisible]=useState(false),[hidden,setHidden]=useState(document.hidden),[reduced,setReduced]=useState(false),[progress,setProgress]=useState(0),[attempt,setAttempt]=useState(0),[moving,setMoving]=useState(false);
  const slideTween=useRef(null),layers=useRef([]),pin=useRef(null),reel=useRef(null),touch=useRef(null),elapsed=useRef(0),buttons=useRef([]);const current=picks[shown];

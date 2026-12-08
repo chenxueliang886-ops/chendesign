@@ -23,8 +23,8 @@ function MusicToggle(){
  }
  return <div className="music-control"><button className={'music-toggle '+(playing?'is-playing':'')} onClick={toggle} aria-pressed={playing} aria-label={playing||loading?'关闭背景音乐':'打开背景音乐'} title={playing||loading?'点击关闭音乐':'点击播放音乐'}>{playing?<Volume2 size={17}/>:<VolumeX size={17}/>}<span>{loading?'音乐加载中':playing?'音乐开':'音乐关'}</span><i aria-hidden="true"><b/><b/><b/></i></button><span className="music-status" role="status">{error}</span></div>
 }
-const selectedProjects=['ai-membership','vw-app','geely','ai-technician','tesla','jetta'].map(id=>projects.find(project=>project.id===id));
-const labRows=[['qiandao','hongqi','zima','meto','automaster-gpt','xpeng'],['insurance','vw-web','caixing-web','anniversary-13','caixing-brand','automaster-brand']].map(row=>row.map(id=>projects.find(project=>project.id===id)));
+const selectedProjects=['ai-membership','vw-app','anniversary-13','ai-technician','tesla','jetta'].map(id=>projects.find(project=>project.id===id));
+const labRows=[['qiandao','hongqi','zima','meto','automaster-gpt','xpeng'],['insurance','vw-web','caixing-web','geely','caixing-brand','automaster-brand']].map(row=>row.map(id=>projects.find(project=>project.id===id)));
 function App(){
  const [active,setActive]=useState(null),[all,setAll]=useState(false),[filter,setFilter]=useState('全部作品'),[menu,setMenu]=useState(false),[year,setYear]=useState(4),[mono,setMono]=useState(false),[copied,setCopied]=useState(false),[ready,setReady]=useState(false);
  const previousFocus=useRef(null),dialog=useRef(null);
