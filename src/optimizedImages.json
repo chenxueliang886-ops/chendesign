@@ -1648,5 +1648,23 @@
         "width": 1672
       }
     ]
+  },
+  "/projects/remote-service/cover-dark.jpg": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/remote-service/cover-dark-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/cover-dark-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/cover-dark-1672.webp",
+        "width": 1672
+      }
+    ]
   }
 }
