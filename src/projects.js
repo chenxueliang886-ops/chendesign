@@ -463,6 +463,49 @@ export const projects = [
     "type": "品牌 / 视觉"
   },
   {
+    "id": "anniversary-13",
+    "name": "百车宝 13 周年活动设计",
+    "group": "品牌 / 视觉",
+    "subtitle": "聚力十三布新局，百车驭智竞新程。",
+    "tags": [
+      "品牌视觉",
+      "周年活动",
+      "线下物料"
+    ],
+    "pages": [
+      "/projects/anniversary-13/cover.jpg",
+      "/projects/anniversary-13/00.png",
+      "/projects/anniversary-13/01.png",
+      "/projects/anniversary-13/02.png",
+      "/projects/anniversary-13/03.png",
+      "/projects/anniversary-13/04.png",
+      "/projects/anniversary-13/05.png",
+      "/projects/anniversary-13/06.png",
+      "/projects/anniversary-13/07.png",
+      "/projects/anniversary-13/08.png",
+      "/projects/anniversary-13/09.png",
+      "/projects/anniversary-13/10.png"
+    ],
+    "pageTitles": [
+      "项目封面",
+      "周年主题",
+      "主视觉",
+      "项目概览",
+      "标志与概念",
+      "设计理念",
+      "主题阐释",
+      "核心视觉",
+      "活动海报与导视",
+      "线下体验与周边",
+      "活动影像",
+      "设计复盘"
+    ],
+    "cover": "/projects/anniversary-13/cover.jpg",
+    "desc": "围绕百车宝 13 周年主题，展示纪念标志、主视觉、活动海报、空间导视、互动场景与纪念周边，将统一的品牌视觉延伸至线下活动体验。",
+    "category": "BRAND IDENTITY & EVENT DESIGN",
+    "type": "品牌 / 视觉"
+  },
+  {
     "id": "logos",
     "name": "品牌标志设计合集",
     "group": "品牌 / 视觉",

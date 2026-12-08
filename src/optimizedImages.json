@@ -2296,5 +2296,221 @@
         "width": 1920
       }
     ]
+  },
+  "/projects/anniversary-13/cover.jpg": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/anniversary-13/cover-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/cover-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/cover-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/anniversary-13/00.png": {
+    "width": 1440,
+    "height": 410,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/anniversary-13/00-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/00-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/00-1440.webp",
+        "width": 1440
+      }
+    ]
+  },
+  "/projects/anniversary-13/01.png": {
+    "width": 1440,
+    "height": 962,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/anniversary-13/01-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/01-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/01-1440.webp",
+        "width": 1440
+      }
+    ]
+  },
+  "/projects/anniversary-13/02.png": {
+    "width": 1440,
+    "height": 450,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/anniversary-13/02-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/02-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/02-1440.webp",
+        "width": 1440
+      }
+    ]
+  },
+  "/projects/anniversary-13/03.png": {
+    "width": 1440,
+    "height": 790,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/anniversary-13/03-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/03-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/03-1440.webp",
+        "width": 1440
+      }
+    ]
+  },
+  "/projects/anniversary-13/04.png": {
+    "width": 1440,
+    "height": 570,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/anniversary-13/04-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/04-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/04-1440.webp",
+        "width": 1440
+      }
+    ]
+  },
+  "/projects/anniversary-13/05.png": {
+    "width": 1440,
+    "height": 365,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/anniversary-13/05-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/05-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/05-1440.webp",
+        "width": 1440
+      }
+    ]
+  },
+  "/projects/anniversary-13/06.png": {
+    "width": 1440,
+    "height": 1170,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/anniversary-13/06-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/06-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/06-1440.webp",
+        "width": 1440
+      }
+    ]
+  },
+  "/projects/anniversary-13/07.png": {
+    "width": 1440,
+    "height": 1240,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/anniversary-13/07-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/07-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/07-1440.webp",
+        "width": 1440
+      }
+    ]
+  },
+  "/projects/anniversary-13/08.png": {
+    "width": 1440,
+    "height": 1300,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/anniversary-13/08-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/08-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/08-1440.webp",
+        "width": 1440
+      }
+    ]
+  },
+  "/projects/anniversary-13/09.png": {
+    "width": 1440,
+    "height": 435,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/anniversary-13/09-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/09-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/09-1440.webp",
+        "width": 1440
+      }
+    ]
+  },
+  "/projects/anniversary-13/10.png": {
+    "width": 1440,
+    "height": 475,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/anniversary-13/10-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/10-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/10-1440.webp",
+        "width": 1440
+      }
+    ]
   }
 }
