@@ -2242,5 +2242,23 @@
         "width": 1920
       }
     ]
+  },
+  "/projects/remote-service/cover-studio.png": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/remote-service/cover-studio-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/cover-studio-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/cover-studio-1672.webp",
+        "width": 1672
+      }
+    ]
   }
 }

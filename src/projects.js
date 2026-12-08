@@ -183,7 +183,7 @@ export const projects = [
       "交易闭环"
     ],
     "pages": [
-      "/projects/remote-service/cover-dark.jpg",
+      "/projects/remote-service/cover-studio.png",
       "/projects/remote-service/02.png",
       "/projects/remote-service/03.png",
       "/projects/remote-service/04.png",
@@ -199,7 +199,7 @@ export const projects = [
       "/projects/remote-service/14.png",
       "/projects/remote-service/15.png"
     ],
-    "cover": "/projects/remote-service/cover-dark.jpg",
+    "cover": "/projects/remote-service/cover-studio.png",
     "desc": "围绕汽车大师远程技术服务，展示全链路页面概览、项目背景与职责、用户场景与痛点、核心设计策略、服务架构、咨询与付费体验、服务状态、售后保障以及组件体系与设计沉淀。",
     "category": "REMOTE TECHNICAL SERVICE",
     "type": "App / 小程序",
