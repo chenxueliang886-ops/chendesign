@@ -2980,5 +2980,23 @@
         "width": 1920
       }
     ]
+  },
+  "/projects/ai-technician/interfaces-dark.jpg": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/ai-technician/interfaces-dark-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/interfaces-dark-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/interfaces-dark-1920.webp",
+        "width": 1920
+      }
+    ]
   }
 }

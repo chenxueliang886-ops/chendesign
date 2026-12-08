@@ -133,7 +133,7 @@ export const projects = [
     ],
     "pages": [
       "/projects/ai-technician/cover-dark.jpg",
-      "/projects/ai-technician/interfaces.jpg",
+      "/projects/ai-technician/interfaces-dark.jpg",
       "/projects/ai-technician/revised/02.png",
       "/projects/ai-technician/revised/03.png",
       "/projects/ai-technician/revised/04.png",
