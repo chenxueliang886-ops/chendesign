@@ -282,22 +282,55 @@ export const projects = [
     "type": "App / 小程序"
   },
   {
-    "id": "hongqi",
-    "name": "红旗智能语音系统",
+    "id": "automaster-gpt",
+    "name": "AutoMasterGPT · Chatbot",
     "group": "后台系统",
-    "subtitle": "以清晰的信息组织，承载复杂业务。",
+    "subtitle": "从智能问答到专业故障诊断的人机协作体验。",
     "tags": [
-      "B 端设计",
-      "数据看板"
+      "AI 产品设计",
+      "LLM 交互",
+      "专业诊断"
     ],
     "pages": [
-      35,
-      36
+      "/projects/automaster-gpt/cover.png",
+      "/projects/automaster-gpt/02.png",
+      "/projects/automaster-gpt/03.png",
+      "/projects/automaster-gpt/04.png",
+      "/projects/automaster-gpt/05.png",
+      "/projects/automaster-gpt/06.png",
+      "/projects/automaster-gpt/07.png",
+      "/projects/automaster-gpt/08.png",
+      "/projects/automaster-gpt/09.png",
+      "/projects/automaster-gpt/10.png",
+      "/projects/automaster-gpt/11.png",
+      "/projects/automaster-gpt/12.png",
+      "/projects/automaster-gpt/13.png",
+      "/projects/automaster-gpt/14.png",
+      "/projects/automaster-gpt/15.png",
+      "/projects/automaster-gpt/16.png"
     ],
-    "cover": 35,
-    "desc": "覆盖数据看板、DCC 邀约、展厅接待、话术搜索与系统设置等模块的后台系统设计。",
-    "category": "SYSTEM & DASHBOARD",
-    "type": "后台系统"
+    "cover": "/projects/automaster-gpt/cover.png",
+    "desc": "围绕汽车维修场景，展示从聊天工具到专业诊断工作台的设计过程，涵盖车型理解、场景引导、多模态输入、诊断可视化、依据溯源、反馈机制与业务服务闭环。",
+    "category": "AI AGENT & LLM INTERACTION",
+    "type": "后台系统",
+    "pageTitles": [
+      "项目封面",
+      "让专业维修知识，触手可及",
+      "AI 能回答，如何真正解决问题？",
+      "从聊天工具到专业诊断工作台",
+      "让维修任务在同一对话中连续发生",
+      "让 AI 更懂每一款车",
+      "从空白输入到场景化引导",
+      "让技师用自然方式描述故障",
+      "从等待到理解",
+      "鱼骨图 · 专业诊断可视化",
+      "有答案，更有依据",
+      "把对话变成专业工作台",
+      "让每一次反馈成为优化输入",
+      "从核心交互到业务服务闭环",
+      "统一的 AI 交互语言",
+      "不止于 Chatbot"
+    ]
   },
   {
     "id": "xpeng",
