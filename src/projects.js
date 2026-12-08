@@ -134,20 +134,21 @@ export const projects = [
     "pages": [
       "/projects/ai-technician/cover-dark.jpg",
       "/projects/ai-technician/interfaces.jpg",
-      "/projects/ai-technician/review-02.png",
-      "/projects/ai-technician/review-03.png",
-      "/projects/ai-technician/review-04.png",
-      "/projects/ai-technician/review-05.png",
-      "/projects/ai-technician/review-06.png",
-      "/projects/ai-technician/review-07.png",
-      "/projects/ai-technician/review-08.png",
-      "/projects/ai-technician/review-09.png",
-      "/projects/ai-technician/review-10.png",
-      "/projects/ai-technician/review-11.png",
-      "/projects/ai-technician/review-12.png",
-      "/projects/ai-technician/review-13.png",
-      "/projects/ai-technician/review-14.png",
-      "/projects/ai-technician/review-15.png"
+      "/projects/ai-technician/revised/02.png",
+      "/projects/ai-technician/revised/03.png",
+      "/projects/ai-technician/revised/04.png",
+      "/projects/ai-technician/revised/05.png",
+      "/projects/ai-technician/revised/06.png",
+      "/projects/ai-technician/revised/07.png",
+      "/projects/ai-technician/revised/08.png",
+      "/projects/ai-technician/revised/09.png",
+      "/projects/ai-technician/revised/10.png",
+      "/projects/ai-technician/revised/11.png",
+      "/projects/ai-technician/revised/12.png",
+      "/projects/ai-technician/revised/13.png",
+      "/projects/ai-technician/revised/14.png",
+      "/projects/ai-technician/revised/15.png",
+      "/projects/ai-technician/revised/16.png"
     ],
     "cover": "/projects/ai-technician/cover-dark.jpg",
     "desc": "从产品背景与体验架构出发，展示首次使用、车辆信息补全、多路径车辆识别、AI 响应状态、专业回答、资料溯源、多模态交互、会话服务闭环与系统化设计。",
@@ -169,7 +170,8 @@ export const projects = [
       "资料溯源",
       "多模态交互",
       "会话服务闭环",
-      "系统化设计"
+      "系统化设计",
+      "项目复盘"
     ]
   },
   {
