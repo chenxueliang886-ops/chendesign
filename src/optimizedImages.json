@@ -152,5 +152,1483 @@
         "width": 1672
       }
     ]
+  },
+  "/brands/automaster-gpt.png": {
+    "width": 1491,
+    "height": 140,
+    "variants": [
+      {
+        "src": "/optimized/site/brands/automaster-gpt-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/brands/automaster-gpt-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/brands/automaster-gpt-1491.webp",
+        "width": 1491
+      }
+    ]
+  },
+  "/brands/automaster.png": {
+    "width": 8362,
+    "height": 1507,
+    "variants": [
+      {
+        "src": "/optimized/site/brands/automaster-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/brands/automaster-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/brands/automaster-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/brands/baichebao.png": {
+    "width": 4211,
+    "height": 940,
+    "variants": [
+      {
+        "src": "/optimized/site/brands/baichebao-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/brands/baichebao-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/brands/baichebao-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/brands/geely.webp": {
+    "width": 1280,
+    "height": 693,
+    "variants": [
+      {
+        "src": "/optimized/site/brands/geely-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/brands/geely-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/brands/geely-1280.webp",
+        "width": 1280
+      }
+    ]
+  },
+  "/brands/hongqi.png": {
+    "width": 640,
+    "height": 480,
+    "variants": [
+      {
+        "src": "/optimized/site/brands/hongqi-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/brands/hongqi-640.webp",
+        "width": 640
+      }
+    ]
+  },
+  "/brands/jetta.png": {
+    "width": 640,
+    "height": 480,
+    "variants": [
+      {
+        "src": "/optimized/site/brands/jetta-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/brands/jetta-640.webp",
+        "width": 640
+      }
+    ]
+  },
+  "/brands/tesla.webp": {
+    "width": 1280,
+    "height": 1275,
+    "variants": [
+      {
+        "src": "/optimized/site/brands/tesla-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/brands/tesla-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/brands/tesla-1280.webp",
+        "width": 1280
+      }
+    ]
+  },
+  "/brands/volkswagen.png": {
+    "width": 1500,
+    "height": 1500,
+    "variants": [
+      {
+        "src": "/optimized/site/brands/volkswagen-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/brands/volkswagen-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/brands/volkswagen-1500.webp",
+        "width": 1500
+      }
+    ]
+  },
+  "/brands/xpeng.png": {
+    "width": 150,
+    "height": 80,
+    "variants": [
+      {
+        "src": "/optimized/site/brands/xpeng-150.webp",
+        "width": 150
+      }
+    ]
+  },
+  "/portrait.png": {
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "src": "/optimized/site/portrait-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/portrait-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/portrait-1254.webp",
+        "width": 1254
+      }
+    ]
+  },
+  "/projects/ai-technician/cover.jpg": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/ai-technician/cover-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/cover-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/cover-1672.webp",
+        "width": 1672
+      }
+    ]
+  },
+  "/projects/ai-technician/interfaces.jpg": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/ai-technician/interfaces-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/interfaces-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/interfaces-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/ai-technician/review-02.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/ai-technician/review-02-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-02-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-02-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/ai-technician/review-03.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/ai-technician/review-03-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-03-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-03-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/ai-technician/review-04.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/ai-technician/review-04-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-04-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-04-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/ai-technician/review-05.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/ai-technician/review-05-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-05-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-05-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/ai-technician/review-06.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/ai-technician/review-06-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-06-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-06-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/ai-technician/review-07.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/ai-technician/review-07-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-07-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-07-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/ai-technician/review-08.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/ai-technician/review-08-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-08-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-08-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/ai-technician/review-09.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/ai-technician/review-09-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-09-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-09-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/ai-technician/review-10.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/ai-technician/review-10-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-10-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-10-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/ai-technician/review-11.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/ai-technician/review-11-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-11-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-11-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/ai-technician/review-12.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/ai-technician/review-12-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-12-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-12-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/ai-technician/review-13.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/ai-technician/review-13-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-13-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-13-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/ai-technician/review-14.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/ai-technician/review-14-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-14-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-14-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/ai-technician/review-15.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/ai-technician/review-15-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-15-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/ai-technician/review-15-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/remote-service/02.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/remote-service/02-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/02-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/02-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/remote-service/03.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/remote-service/03-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/03-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/03-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/remote-service/04.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/remote-service/04-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/04-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/04-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/remote-service/05.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/remote-service/05-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/05-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/05-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/remote-service/06.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/remote-service/06-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/06-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/06-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/remote-service/07.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/remote-service/07-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/07-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/07-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/remote-service/08.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/remote-service/08-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/08-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/08-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/remote-service/09.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/remote-service/09-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/09-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/09-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/remote-service/10.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/remote-service/10-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/10-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/10-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/remote-service/11.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/remote-service/11-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/11-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/11-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/remote-service/12.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/remote-service/12-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/12-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/12-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/remote-service/13.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/remote-service/13-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/13-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/13-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/remote-service/14.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/remote-service/14-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/14-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/14-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/remote-service/15.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/remote-service/15-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/15-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/15-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/remote-service/cover.jpg": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/remote-service/cover-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/cover-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/remote-service/cover-1672.webp",
+        "width": 1672
+      }
+    ]
+  },
+  "/works-v2/page-08.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-08-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-08-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-08-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-09.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-09-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-09-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-09-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-10.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-10-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-10-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-10-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-11.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-11-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-11-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-11-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-12.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-12-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-12-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-12-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-13.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-13-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-13-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-13-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-14.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-14-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-14-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-14-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-15.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-15-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-15-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-15-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-16.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-16-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-16-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-16-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-17.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-17-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-17-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-17-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-18.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-18-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-18-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-18-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-19.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-19-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-19-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-19-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-20.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-20-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-20-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-20-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-21.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-21-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-21-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-21-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-22.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-22-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-22-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-22-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-23.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-23-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-23-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-23-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-24.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-24-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-24-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-24-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-25.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-25-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-25-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-25-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-26.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-26-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-26-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-26-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-27.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-27-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-27-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-27-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-28.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-28-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-28-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-28-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-29.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-29-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-29-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-29-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-30.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-30-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-30-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-30-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-31.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-31-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-31-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-31-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-32.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-32-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-32-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-32-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-33.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-33-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-33-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-33-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-35.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-35-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-35-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-35-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-36.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-36-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-36-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-36-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-37.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-37-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-37-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-37-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-38.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-38-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-38-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-38-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-39.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-39-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-39-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-39-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-41.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-41-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-41-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-41-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-42.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-42-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-42-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-42-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-43.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-43-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-43-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-43-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-44.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-44-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-44-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-44-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-46.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-46-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-46-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-46-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-47.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-47-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-47-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-47-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-48.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-48-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-48-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-48-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-49.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-49-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-49-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-49-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-50.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-50-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-50-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-50-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-51.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-51-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-51-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-51-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/works-v2/page-52.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/works-v2/page-52-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/works-v2/page-52-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/works-v2/page-52-1920.webp",
+        "width": 1920
+      }
+    ]
   }
 }

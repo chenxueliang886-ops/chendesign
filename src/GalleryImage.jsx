@@ -1,3 +1,4 @@
+import {imagePath} from './imageProps';
 import React,{useState} from 'react';
 import {workImage} from './projects';
 import {assetUrl} from './assetUrl';
@@ -5,7 +6,7 @@ import optimizedImages from './optimizedImages.json';
 
 export default function GalleryImage({page,alt,first=false}){
  const [loaded,setLoaded]=useState(false),[failed,setFailed]=useState(false),[attempt,setAttempt]=useState(0);
- const original=workImage(page),optimized=optimizedImages[page];
+ const original=workImage(page),optimized=optimizedImages[imagePath(page)];
  const url=path=>assetUrl(path)+(attempt?`?retry=${attempt}`:'');
  const src=optimized?url(optimized.variants.at(-1).src):original+(attempt?`?retry=${attempt}`:'');
  return <div className="gallery-image" aria-busy={!loaded&&!failed}>
