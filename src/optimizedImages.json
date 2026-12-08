@@ -2512,5 +2512,203 @@
         "width": 1440
       }
     ]
+  },
+  "/projects/anniversary-13/revised/00.png": {
+    "width": 2160,
+    "height": 615,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/00-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/00-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/00-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/anniversary-13/revised/01.png": {
+    "width": 2160,
+    "height": 1443,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/01-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/01-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/01-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/anniversary-13/revised/02.png": {
+    "width": 2160,
+    "height": 675,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/02-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/02-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/02-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/anniversary-13/revised/03.png": {
+    "width": 2160,
+    "height": 1185,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/03-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/03-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/03-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/anniversary-13/revised/04.png": {
+    "width": 2160,
+    "height": 855,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/04-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/04-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/04-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/anniversary-13/revised/05.png": {
+    "width": 2160,
+    "height": 548,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/05-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/05-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/05-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/anniversary-13/revised/06.png": {
+    "width": 2160,
+    "height": 1755,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/06-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/06-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/06-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/anniversary-13/revised/07.png": {
+    "width": 2160,
+    "height": 1860,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/07-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/07-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/07-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/anniversary-13/revised/08.png": {
+    "width": 2160,
+    "height": 1950,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/08-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/08-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/08-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/anniversary-13/revised/09.png": {
+    "width": 2160,
+    "height": 653,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/09-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/09-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/09-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/anniversary-13/revised/10.png": {
+    "width": 2160,
+    "height": 713,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/10-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/10-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/anniversary-13/revised/10-1920.webp",
+        "width": 1920
+      }
+    ]
   }
 }

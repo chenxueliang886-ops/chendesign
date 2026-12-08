@@ -474,17 +474,17 @@ export const projects = [
     ],
     "pages": [
       "/projects/anniversary-13/cover.jpg",
-      "/projects/anniversary-13/00.png",
-      "/projects/anniversary-13/01.png",
-      "/projects/anniversary-13/02.png",
-      "/projects/anniversary-13/03.png",
-      "/projects/anniversary-13/04.png",
-      "/projects/anniversary-13/05.png",
-      "/projects/anniversary-13/06.png",
-      "/projects/anniversary-13/07.png",
-      "/projects/anniversary-13/08.png",
-      "/projects/anniversary-13/09.png",
-      "/projects/anniversary-13/10.png"
+      "/projects/anniversary-13/revised/00.png",
+      "/projects/anniversary-13/revised/01.png",
+      "/projects/anniversary-13/revised/02.png",
+      "/projects/anniversary-13/revised/03.png",
+      "/projects/anniversary-13/revised/04.png",
+      "/projects/anniversary-13/revised/05.png",
+      "/projects/anniversary-13/revised/06.png",
+      "/projects/anniversary-13/revised/07.png",
+      "/projects/anniversary-13/revised/08.png",
+      "/projects/anniversary-13/revised/09.png",
+      "/projects/anniversary-13/revised/10.png"
     ],
     "pageTitles": [
       "项目封面",
