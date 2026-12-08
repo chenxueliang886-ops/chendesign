@@ -1972,5 +1972,275 @@
         "width": 1920
       }
     ]
+  },
+  "/projects/automaster-gpt/revised/02.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/02-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/02-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/02-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/automaster-gpt/revised/03.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/03-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/03-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/03-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/automaster-gpt/revised/04.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/04-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/04-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/04-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/automaster-gpt/revised/05.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/05-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/05-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/05-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/automaster-gpt/revised/06.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/06-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/06-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/06-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/automaster-gpt/revised/07.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/07-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/07-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/07-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/automaster-gpt/revised/08.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/08-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/08-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/08-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/automaster-gpt/revised/09.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/09-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/09-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/09-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/automaster-gpt/revised/10.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/10-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/10-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/10-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/automaster-gpt/revised/11.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/11-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/11-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/11-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/automaster-gpt/revised/12.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/12-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/12-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/12-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/automaster-gpt/revised/13.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/13-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/13-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/13-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/automaster-gpt/revised/14.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/14-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/14-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/14-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/automaster-gpt/revised/15.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/15-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/15-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/15-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/automaster-gpt/revised/16.png": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/16-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/16-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/automaster-gpt/revised/16-1920.webp",
+        "width": 1920
+      }
+    ]
   }
 }
