@@ -2998,5 +2998,149 @@
         "width": 1920
       }
     ]
+  },
+  "/projects/annual-2026/cover.png": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/annual-2026/cover-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/annual-2026/cover-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/annual-2026/cover-1672.webp",
+        "width": 1672
+      }
+    ]
+  },
+  "/projects/annual-2026/01.png": {
+    "width": 1920,
+    "height": 2110,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/annual-2026/01-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/annual-2026/01-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/annual-2026/01-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/annual-2026/02.png": {
+    "width": 1920,
+    "height": 2220,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/annual-2026/02-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/annual-2026/02-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/annual-2026/02-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/annual-2026/03.png": {
+    "width": 1920,
+    "height": 590,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/annual-2026/03-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/annual-2026/03-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/annual-2026/03-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/annual-2026/04.png": {
+    "width": 1920,
+    "height": 3475,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/annual-2026/04-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/annual-2026/04-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/annual-2026/04-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/annual-2026/05.jpg": {
+    "width": 1920,
+    "height": 1695,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/annual-2026/05-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/annual-2026/05-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/annual-2026/05-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/annual-2026/06.jpg": {
+    "width": 1920,
+    "height": 1220,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/annual-2026/06-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/annual-2026/06-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/annual-2026/06-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/projects/annual-2026/07.jpg": {
+    "width": 1920,
+    "height": 2915,
+    "variants": [
+      {
+        "src": "/optimized/site/projects/annual-2026/07-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/optimized/site/projects/annual-2026/07-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/optimized/site/projects/annual-2026/07-1920.webp",
+        "width": 1920
+      }
+    ]
   }
 }

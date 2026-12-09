@@ -508,6 +508,41 @@ export const projects = [
     "type": "品牌 / 视觉"
   },
   {
+    "id": "annual-2026",
+    "name": "2026 年会 LOGO 设计与应用",
+    "group": "品牌 / 视觉",
+    "subtitle": "骏马驰骋，驭势向新。",
+    "tags": [
+      "标志设计",
+      "品牌视觉",
+      "年会应用"
+    ],
+    "pages": [
+      "/projects/annual-2026/cover.png",
+      "/projects/annual-2026/01.png",
+      "/projects/annual-2026/02.png",
+      "/projects/annual-2026/03.png",
+      "/projects/annual-2026/04.png",
+      "/projects/annual-2026/05.jpg",
+      "/projects/annual-2026/06.jpg",
+      "/projects/annual-2026/07.jpg"
+    ],
+    "pageTitles": [
+      "项目封面",
+      "项目概览",
+      "原始标志与设计理念",
+      "品牌色彩",
+      "年会现场与舞台应用",
+      "签到与互动应用",
+      "空间导视",
+      "奖牌与纪念物料"
+    ],
+    "cover": "/projects/annual-2026/cover.png",
+    "desc": "以2026马年为创意核心，将年份数字、生肖骏马与百车宝品牌符号融为年度标志，并延伸至年会舞台、签到互动、空间导视及荣誉奖牌，构建统一的活动视觉体验。",
+    "category": "BRAND IDENTITY & EVENT DESIGN",
+    "type": "品牌 / 视觉"
+  },
+  {
     "id": "logos",
     "name": "品牌标志设计合集",
     "group": "品牌 / 视觉",
