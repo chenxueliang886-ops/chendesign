@@ -52,3 +52,14 @@ footer .music-credit{font-size:11px;line-height:1.8}footer .music-credit a{text-
 .brand-star{display:inline-block;width:1em;height:1em;vertical-align:-.12em;flex-shrink:0}.card-star .brand-star,.lab-star .brand-star,.contact-star .brand-star{display:block}.contact-star{text-shadow:none;filter:drop-shadow(15px 15px 0 #3e684d) drop-shadow(15px 15px 0 #1f3928)}
 
 .gallery-image{position:relative;min-height:110px;background:#101b14;margin-bottom:2px}.gallery-image a{margin-bottom:0}.gallery-image-status{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:16px;color:var(--muted);font-size:13px;background:#101b14}.gallery-image-status button{padding:9px 16px;border:1px solid var(--line);border-radius:24px;color:var(--accent)}
+
+/* Selected work: nine aligned cards, with responsive image sizes. */
+.selected-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 28px;align-items:start}
+.selected-grid .project{min-width:0;width:100%;align-self:start}
+.selected-grid .project:nth-child(even){translate:none}
+.selected-grid .project-image{aspect-ratio:16/9;border-radius:18px}
+.selected-grid .project-info{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:6px;padding-top:16px}
+.selected-grid .project-info h4{font-size:18px;line-height:1.45;min-height:2.9em;overflow-wrap:anywhere}
+.selected-grid .project-info>span{font-size:12px;margin:0;line-height:1.5}
+@media(max-width:1100px){.selected-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 24px}}
+@media(max-width:650px){.selected-grid{grid-template-columns:minmax(0,1fr);gap:32px}.selected-grid .project-info h4{min-height:0}.selected-grid .project-image{border-radius:18px}}
