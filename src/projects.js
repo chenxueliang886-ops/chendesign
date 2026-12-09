@@ -518,7 +518,6 @@ export const projects = [
       "年会应用"
     ],
     "pages": [
-      "/projects/annual-2026/cover.png",
       "/projects/annual-2026/01.png",
       "/projects/annual-2026/02.png",
       "/projects/annual-2026/03.png",
@@ -528,7 +527,6 @@ export const projects = [
       "/projects/annual-2026/07.jpg"
     ],
     "pageTitles": [
-      "项目封面",
       "项目概览",
       "原始标志与设计理念",
       "品牌色彩",
